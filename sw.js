@@ -1,4 +1,4 @@
-const CACHE_NAME = "siri-sutra-v1";
+const CACHE_NAME = "siri-sutra-v2";
 const CORE_ASSETS = [
   "./",
   "index.html",
@@ -35,6 +35,15 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+async function networkFirst(request) {
+  const response = await fetch(request);
+  if (response && response.ok) {
+    const copy = response.clone();
+    caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+  }
+  return response;
+}
+
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
@@ -44,21 +53,32 @@ self.addEventListener("fetch", (event) => {
 
   if (request.mode === "navigate") {
     event.respondWith(
-      fetch(request)
-        .then((response) => {
-          if (response && response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-          }
-          return response;
-        })
-        .catch(() => caches.match(request).then((cached) => cached || caches.match("index.html")))
+      networkFirst(request).catch(() =>
+        caches.match(request, { ignoreSearch: true }).then((cached) => cached || caches.match("index.html"))
+      )
+    );
+    return;
+  }
+
+  const isCode =
+    request.destination === "script" ||
+    request.destination === "style" ||
+    url.pathname.endsWith(".js") ||
+    url.pathname.endsWith(".css") ||
+    url.pathname.endsWith(".webmanifest") ||
+    url.pathname.endsWith(".json");
+
+  if (isCode) {
+    event.respondWith(
+      networkFirst(request).catch(() =>
+        caches.match(request, { ignoreSearch: true }).then((cached) => cached || Response.error())
+      )
     );
     return;
   }
 
   event.respondWith(
-    caches.match(request).then((cached) => {
+    caches.match(request, { ignoreSearch: true }).then((cached) => {
       if (cached) return cached;
       return fetch(request).then((response) => {
         if (response && response.ok) {
@@ -66,7 +86,7 @@ self.addEventListener("fetch", (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
         }
         return response;
-      }).catch(() => cached);
+      });
     })
   );
 });
