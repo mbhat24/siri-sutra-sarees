@@ -13,7 +13,6 @@ All photographs are used under the [Unsplash License](https://unsplash.com/licen
 | Midnight Zari | Dhruv vishwakarma | https://unsplash.com/photos/ZIScMboV_YY |
 | Marigold Festive and Festive collection | Dhruv vishwakarma | https://unsplash.com/photos/wgEWSRQuoEE |
 | Jamun Silk | Bulbul Ahmed | https://unsplash.com/photos/v9nCfAKxxx4 |
-| Lavender Loom | Kolkata Models | https://unsplash.com/photos/DWjFMJP0Lqk |
 | Rani Handloom and wedding edit | Jainica Dhingra | https://unsplash.com/photos/lyK1Pq4JE8E |
 | Rosewood Silk | Bulbul Ahmed | https://unsplash.com/photos/vvI7zHZ7vz4 |
 | Kumkum Zari | Urvi Kotasthane | https://unsplash.com/photos/GRQTCeP0MqU |

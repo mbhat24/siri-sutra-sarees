@@ -10,7 +10,7 @@ A complete, production-ready storefront for a home-run saree boutique in Sirsi, 
 ## What's included
 
 - Editorial, mobile-first brand experience with custom logo mark, favicons, PWA icons and Open Graph image.
-- Handpicked catalogue of 13 sarees across Silk, Cotton, Festive and Handloom collections.
+- Handpicked catalogue of 12 sarees across Silk, Cotton, Festive and Handloom collections.
 - Search, category filters, saved sarees, sorting and quick-view product details.
 - Persistent shopping bag with quantities, free-shipping progress and order summary.
 - Checkout that collects delivery details and opens a ready-to-send order in email — or WhatsApp when a number is configured.

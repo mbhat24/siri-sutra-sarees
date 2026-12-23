@@ -144,24 +144,6 @@ window.SIRI_PRODUCTS = [
     details: ["5.5 m saree with 0.8 m unstitched blouse piece", "Medium weight silk blend", "Subtle metallic border"]
   },
   {
-    id: "lavender-loom",
-    name: "Lavender Loom",
-    category: "Cotton",
-    price: 3850,
-    mrp: 4490,
-    image: "assets/images/lavender-loom.jpg",
-    alt: "Woman wearing a soft lavender saree with a bright pink and gold border",
-    badge: "New",
-    fabric: "Handloom cotton-silk",
-    color: "Lavender with rani pink and gold",
-    border: "Contrast zari border",
-    blouse: "Unstitched blouse piece included",
-    occasion: "Day weddings, haldi and festive lunches",
-    care: "Dry clean or gentle hand wash; dry in shade",
-    description: "Soft lavender with a bright rani pink border. It is cheerful, modern and a lovely change from the usual festive palette.",
-    details: ["5.5 m saree with 0.8 m unstitched blouse piece", "Cotton-silk blend", "Lightweight with a soft fall"]
-  },
-  {
     id: "jamun-silk",
     name: "Jamun Silk",
     category: "Silk",
