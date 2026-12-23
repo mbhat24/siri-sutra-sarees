@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mbhat24.github.io/siri-sutra-sarees/sitemap.xml

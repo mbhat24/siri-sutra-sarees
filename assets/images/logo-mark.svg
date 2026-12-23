@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Siri Sutra brand mark</title>
+  <desc id="desc">A four-petal buti motif inside a deep green and gold medallion</desc>
+  <circle cx="32" cy="32" r="32" fill="#123B34"/>
+  <circle cx="32" cy="32" r="28.25" fill="none" stroke="#C9A45C" stroke-width="1.1"/>
+  <path d="M32 14.5c3.1 6.2 3.1 10.8 0 16-3.1-5.2-3.1-9.8 0-16Z" fill="#E7D1A1"/>
+  <path d="M32 49.5c-3.1-6.2-3.1-10.8 0-16 3.1 5.2 3.1 9.8 0 16Z" fill="#E7D1A1"/>
+  <path d="M14.5 32c6.2-3.1 10.8-3.1 16 0-5.2 3.1-9.8 3.1-16 0Z" fill="#E7D1A1" fill-opacity=".88"/>
+  <path d="M49.5 32c-6.2 3.1-10.8 3.1-16 0 5.2-3.1 9.8-3.1 16 0Z" fill="#E7D1A1" fill-opacity=".88"/>
+  <circle cx="32" cy="32" r="4.6" fill="#B45132"/>
+  <circle cx="32" cy="32" r="1.7" fill="#F8F1E4"/>
+  <circle cx="21" cy="21" r="1.1" fill="#C9A45C"/>
+  <circle cx="43" cy="21" r="1.1" fill="#C9A45C"/>
+  <circle cx="21" cy="43" r="1.1" fill="#C9A45C"/>
+  <circle cx="43" cy="43" r="1.1" fill="#C9A45C"/>
+</svg>
